@@ -1,8 +1,18 @@
 <div class="projects-scroll">
   <div class="project-card">
+  <img src="/images/anomaly_overview.png" alt="Recovery loop: monitor, inference from a behavior library, and a certificate before deployment" style="object-fit:contain;" />
+  <h3>Online Anomaly Recovery from Memory</h3>
+  <p>Lets an MPC-driven robot notice when one of its design assumptions breaks, recall a fix from past anomalies, and verify it before acting. In simulation: 95% of failures detected with zero false alarms, and 45% of failed runs rescued (vs. 13% for a full model refit). Under review at RSS 2027.</p>
+  <div class="tags"><span class="tag">MPC</span><span class="tag">anomaly detection</span><span class="tag">fault-tolerant control</span><span class="tag">certified recovery</span></div>
+    <div class="project-meta">
+      <span class="project-date">2026–</span>
+  <a class="read-more" href="{{ '/anomaly-recovery/' | relative_url }}">Read more →</a>
+    </div>
+  </div>
+  <div class="project-card">
   <img src="/images/racer_hardware.jpg" alt="Time-lapse of a Unitree Go2W racing an indoor track with RACER" />
   <h3>RACER: Learned Residual Dynamics for Quadruped Racing</h3>
-  <p>Learns how an RL locomotion policy actually tracks commands, so a GPU-parallel MPPI planner can race on it. A low-rank sim-to-real adaptation needs only a few hundred real samples. On hardware: every lap completed up to 3.2 m/s, where the kinematic baseline completed none. Submitted to ICRA 2027.</p>
+  <p>Learns how an RL locomotion policy actually tracks commands, so a GPU-parallel MPPI planner can race on it. A low-rank sim-to-real adaptation needs only a few hundred real samples. On hardware: every lap completed up to 3.2 m/s, where the kinematic baseline completed none. Under review at ICRA 2027, <a href="https://arxiv.org/abs/2610.07409">arXiv</a>.</p>
   <div class="tags"><span class="tag">MPPI</span><span class="tag">learned dynamics</span><span class="tag">low-rank adaptation</span><span class="tag">sim-to-real</span><span class="tag">PyTorch</span></div>
     <div class="project-meta">
       <span class="project-date">2026</span>
@@ -12,7 +22,7 @@
   <div class="project-card">
   <img src="/images/nonplanar_stack.svg" alt="Pipeline from depth camera to terrain lookahead, roll MPC, lean interface and RL policy" style="object-fit:contain;" />
   <h3>Perception-Driven Roll Control on Nonplanar Terrain</h3>
-  <p>Depth camera + IMU see terrain bank up to 3 m ahead. A sub-millisecond MPC leans the robot into it through an Isaac Lab PPO locomotion policy without retraining. The full loop runs onboard a Jetson Orin. 77% less cornering load transfer in simulation.</p>
+  <p>Depth camera + IMU see terrain bank up to 3 m ahead. A sub-millisecond MPC leans the robot into it through an Isaac Lab PPO locomotion policy without retraining. The full loop runs onboard a Jetson Orin. 77% less cornering load transfer in simulation. Talk and poster at BARS 2026.</p>
   <div class="tags"><span class="tag">RGB-D perception</span><span class="tag">sensor fusion</span><span class="tag">Isaac Lab</span><span class="tag">PPO</span><span class="tag">MPC</span><span class="tag">Jetson Orin</span></div>
     <div class="project-meta">
       <span class="project-date">2026–</span>
@@ -22,7 +32,7 @@
   <div class="project-card">
   <video src="/images/roll.mp4" autoplay loop muted playsinline aria-label="Unitree Go2W racing with active roll control"></video>
   <h3>Racing a Wheeled Quadruped: Active Load Transfer Mitigation via Model Predictive Control</h3>
-  <p>MPC that races a Unitree Go2W on a minimum-time raceline while using its legs to roll the body against lateral load transfer. Validated on hardware. AVEC 2026, <a href="https://github.com/meisman-ucb/go2w-roll-control-mpc">code on GitHub</a>.</p>
+  <p>MPC that races a Unitree Go2W on a minimum-time raceline while using its legs to roll the body against lateral load transfer. Validated on hardware. AVEC 2026, <a href="https://arxiv.org/abs/2606.26313">arXiv</a>, <a href="https://github.com/meisman-ucb/go2w-roll-control-mpc">code on GitHub</a>.</p>
   <div class="tags"><span class="tag">MPC</span><span class="tag">raceline optimization</span><span class="tag">vehicle dynamics</span><span class="tag">hardware</span></div>
     <div class="project-meta">
       <span class="project-date">2026</span>

@@ -3,6 +3,8 @@ layout: default
 
 title: "AUV Autonomy: Model-Based Control for Underwater Vehicles"
 permalink: /vatn/
+# Your reflection on this project; leave empty to hide the section
+reflection: |
 ---
 
 # AUV Autonomy: Model-Based Control for Underwater Vehicles (Vatn Systems, 2025)
@@ -18,3 +20,5 @@ As an Autonomy Engineering Intern (Mar–Aug 2025) I developed model-based contr
 - Implementation: Python/C simulation, ROS 2 integration, and on-board navigation stacks with custom inertial navigation components.
 
 <img src="/images/vatn.gif" width="100%" style="height:auto;" />
+
+{% include reflection.html %}

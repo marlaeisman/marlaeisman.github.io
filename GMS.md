@@ -3,6 +3,8 @@ layout: default
 
 title: "UF's First Electric Formula-Style Vehicle: Design, Manufacturing, and Testing"
 permalink: /GMS/
+# Your reflection on this project; leave empty to hide the section
+reflection: |
 ---
 
 # UF's First Electric Formula-Style Vehicle: Design, Manufacturing, and Testing (2020–2023)
@@ -21,3 +23,5 @@ Led the design, simulation, and manufacturing of UF’s first electric Formula S
 - Designed a 400V lithium-ion battery pack and implemented liquid/air cooling strategies to maintain safe operating temperatures under race loads.
 
 <img src="/images/gms.png" width="100%" style="height:auto;" />
+
+{% include reflection.html %}

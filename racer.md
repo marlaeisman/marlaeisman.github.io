@@ -2,11 +2,15 @@
 layout: default
 title: "RACER: Learned Residual Dynamics for Wheeled-Quadruped Racing"
 permalink: /racer/
+# Your reflection on this project; leave empty to hide the section
+reflection: |
 ---
 
 # RACER: Learned Residual Dynamics for Sampling-Based Racing (2026)
 
-**Paper:** "RACER: Residual-Adaptive Closed-Loop Estimation for Sampling-Based Planning in Wheeled-Quadruped Racing." *Submitted to ICRA 2027.* 
+**Paper:** "RACER: Residual-Adaptive Closed-Loop Estimation for Sampling-Based Planning in Wheeled-Quadruped Racing." Y. Liu\*, **M. Eisman**\*, L. Yang\*, A. Ames, F. Borrelli. *Under review, ICRA 2027.* (\*equal contribution)
+
+[**arXiv**](https://arxiv.org/abs/2610.07409)
 
 **Keywords:** MPPI · sampling-based MPC · learned residual dynamics · low-rank adaptation · sim-to-real · hierarchical RL · Unitree Go2W
 
@@ -34,3 +38,5 @@ permalink: /racer/
 **Stack:** PyTorch, MuJoCo, Isaac Lab / RSL-RL, CasADi, ROS 2.
 
 Related: [roll-control MPC for wheeled-quadruped racing (AVEC 2026)]({{ '/wheeled-quadruped/' | relative_url }}).
+
+{% include reflection.html %}

@@ -2,6 +2,8 @@
 layout: default
 title: "Go2W Research Platform: ROS 2 Stack for a Wheeled Quadruped"
 permalink: /go2w-platform/
+# Your reflection on this project; leave empty to hide the section
+reflection: |
 ---
 
 # Go2W Research Platform: ROS 2 Stack for a Wheeled Quadruped (2025– )
@@ -23,3 +25,5 @@ The platform replaces the Go2W's stock locomotion controller with our own, from 
 It is the lab's shared testbed for reproducible controller comparisons, and the undergraduate researchers I mentor build on it.
 
 **Stack:** ROS 2, C++, Python, CycloneDDS, Unitree SDK2, PyTorch, MuJoCo, Isaac Lab, OptiTrack, Hesai lidar, FAST-LIO2, Intel RealSense, NVIDIA Jetson Orin.
+
+{% include reflection.html %}

@@ -2,6 +2,8 @@
 layout: default
 title: "Volunteer Work"
 permalink: /volunteer/
+# Your reflection on this project; leave empty to hide the section
+reflection: |
 ---
 
 # Volunteer Work
@@ -22,3 +24,5 @@ permalink: /volunteer/
 - Received recognition as the Southside Business Men’s Club Youth Achiever and a **$20,000 scholarship** for community work and academic achievement.
 
 <img src="/images/hfh.jpg" width="100%" style="height:auto;" />
+
+{% include reflection.html %}

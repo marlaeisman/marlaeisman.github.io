@@ -1,0 +1,7 @@
+{%- assign reflection = page.reflection | strip -%}
+{%- if reflection != "" -%}
+<div class="reflection">
+<h3>Reflections</h3>
+{{ reflection | markdownify }}
+</div>
+{%- endif -%}

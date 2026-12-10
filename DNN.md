@@ -3,6 +3,8 @@ layout: default
 
 title: "Adaptive Multi-Agent Herding With Deep Neural Networks"
 permalink: /DNN/
+# Your reflection on this project; leave empty to hide the section
+reflection: |
 ---
 
 # Adaptive Multi-Agent Herding With Deep Neural Networks (2023–2024)
@@ -18,3 +20,5 @@ Created a simulation environment and analysis framework to study coordination an
 - Implementation: Python, NumPy, PyTorch, and a custom simulator for multi-agent dynamics; scripts for reproducible experiments and visualization of convergence and error metrics.
 
 <img src="/images/herding.gif" width="100%" style="height:auto;" />
+
+{% include reflection.html %}
